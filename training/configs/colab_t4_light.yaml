@@ -1,0 +1,40 @@
+seed: 42
+intro_light: true
+raw_data:
+  fake: data/raw/fake.csv
+  real: data/raw/real.csv
+processed_dir: data/processed/robust_v2_light_103
+evaluation_dir: /content/drive/MyDrive/DACN/outputs/evaluation/robust_v2_light_103
+learning_curves: true
+workers: 2
+segmentation_batch_size: 256
+model:
+  backbone: vinai/phobert-base-v2
+  kernels: [2, 3, 5]
+  filters: 128
+  attention_dim: 256
+  fusion_dim: 512
+  projection_dim: 128
+  dropout: 0.3
+  num_classes: 2
+training:
+  batch_size: 16
+  max_length: 192
+  gradient_accumulation_steps: 2
+  freeze_phobert: false
+  fp16: true
+  optimizer: AdamW
+  backbone_lr: 0.00002
+  head_lr: 0.0001
+  epochs: 5
+  fast_dev_run: false
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  lambda_cl: 0.1
+  temperature: 0.1
+  best_metric: macro_f1
+  checkpoint: /content/drive/MyDrive/DACN/outputs/checkpoints/robust_v2_light_103/last_checkpoint.pt
+  variant_subdirs: true
+  auto_resume: true
+  max_vram_gb: 16
+lime_batch_size: 32

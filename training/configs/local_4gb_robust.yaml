@@ -1,0 +1,38 @@
+seed: 42
+raw_data:
+  fake: data/raw/fake.csv
+  real: data/raw/real.csv
+processed_dir: data/processed/robust_v2
+evaluation_dir: outputs/evaluation/robust_v2
+workers: 5
+segmentation_batch_size: 256
+model:
+  backbone: vinai/phobert-base-v2
+  kernels: [2, 3, 5]
+  filters: 128
+  attention_dim: 256
+  fusion_dim: 512
+  projection_dim: 128
+  dropout: 0.3
+  num_classes: 2
+training:
+  batch_size: 4
+  max_length: 128
+  gradient_accumulation_steps: 4
+  freeze_phobert: true
+  fp16: true
+  optimizer: AdamW
+  backbone_lr: 0.00002
+  head_lr: 0.0001
+  epochs: 1
+  fast_dev_run: true
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  lambda_cl: 0.1
+  temperature: 0.1
+  best_metric: macro_f1
+  checkpoint: outputs/checkpoints/robust_v2/last_checkpoint.pt
+  auto_resume: true
+  max_vram_gb: 3.5
+lime_batch_size: 8
+

@@ -1,0 +1,32 @@
+[
+  {
+    "group": "Giật gân",
+    "n": 44,
+    "correct": 35
+  },
+  {
+    "group": "Phóng đại",
+    "n": 44,
+    "correct": 41
+  },
+  {
+    "group": "Phủ định",
+    "n": 44,
+    "correct": 30
+  },
+  {
+    "group": "Truyền miệng",
+    "n": 44,
+    "correct": 26
+  },
+  {
+    "group": "Văn phong mạng xã hội",
+    "n": 44,
+    "correct": 24
+  },
+  {
+    "group": "Xen lẫn đúng sai",
+    "n": 40,
+    "correct": 32
+  }
+]

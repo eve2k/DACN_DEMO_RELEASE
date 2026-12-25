@@ -1,0 +1,261 @@
+id,text,label,label_name,group,group_vi,pair_id
+PD-01-R,Rửa tay bằng xà phòng đúng cách là một trong những biện pháp quan trọng nhất để phòng ngừa bệnh tiêu chảy và nhiễm trùng hô hấp.,1,Real,phong_dai,Phóng đại,PD-01
+PD-01-F,Chỉ cần rửa tay một lần mỗi tuần là hoàn toàn đủ để loại bỏ mọi vi khuẩn gây bệnh trên da.,0,Fake,phong_dai,Phóng đại,PD-01
+PD-02-R,Hút thuốc lá là nguyên nhân hàng đầu gây ung thư phổi và làm tăng nguy cơ mắc bệnh tim mạch rất đáng kể.,1,Real,phong_dai,Phóng đại,PD-02
+PD-02-F,Hút thuốc lá mỗi ngày hoàn toàn vô hại với phổi và còn giúp tim khỏe mạnh gấp nhiều lần.,0,Fake,phong_dai,Phóng đại,PD-02
+PD-03-R,"Tăng huyết áp kéo dài không điều trị có thể gây ra đột quỵ, nhồi máu cơ tim và suy thận rất nghiêm trọng.",1,Real,phong_dai,Phóng đại,PD-03
+PD-03-F,"Tăng huyết áp chưa bao giờ gây ra bất kỳ biến chứng nào, kể cả khi để nhiều năm không điều trị.",0,Fake,phong_dai,Phóng đại,PD-03
+PD-04-R,Ngủ đủ giấc rất quan trọng với sức khỏe vì thiếu ngủ kéo dài làm tăng nguy cơ béo phì và bệnh tim mạch.,1,Real,phong_dai,Phóng đại,PD-04
+PD-04-F,Chỉ cần ngủ hai tiếng mỗi đêm là cơ thể hồi phục hoàn toàn và không bao giờ bị ảnh hưởng gì.,0,Fake,phong_dai,Phóng đại,PD-04
+PD-05-R,"Đái tháo đường type 2 là bệnh mạn tính cần kiểm soát đường huyết suốt đời để tránh biến chứng nặng ở mắt, thận và thần kinh.",1,Real,phong_dai,Phóng đại,PD-05
+PD-05-F,Chỉ cần uống nước chanh mỗi sáng là bệnh đái tháo đường được chữa khỏi hoàn toàn sau đúng một tuần.,0,Fake,phong_dai,Phóng đại,PD-05
+PD-06-R,Tập thể dục đều đặn ít nhất 150 phút mỗi tuần mang lại lợi ích rất lớn cho tim mạch và sức khỏe tinh thần.,1,Real,phong_dai,Phóng đại,PD-06
+PD-06-F,Chỉ cần tập thể dục đúng một buổi mỗi năm là đủ giúp tim khỏe mạnh suốt đời.,0,Fake,phong_dai,Phóng đại,PD-06
+PD-07-R,"Dùng kháng sinh sai cách, tự ý bỏ liều hoặc dùng khi không cần thiết là nguyên nhân quan trọng làm gia tăng tình trạng kháng thuốc.",1,Real,phong_dai,Phóng đại,PD-07
+PD-07-F,Dùng kháng sinh càng nhiều và càng bừa bãi thì vi khuẩn càng bị tiêu diệt và không bao giờ kháng thuốc.,0,Fake,phong_dai,Phóng đại,PD-07
+PD-08-R,Ung thư được phát hiện ở giai đoạn sớm có cơ hội điều trị thành công cao hơn rất nhiều so với giai đoạn muộn.,1,Real,phong_dai,Phóng đại,PD-08
+PD-08-F,Ung thư giai đoạn cuối cũng chắc chắn khỏi một trăm phần trăm nếu bạn uống đúng một loại lá.,0,Fake,phong_dai,Phóng đại,PD-08
+PD-09-R,Ăn quá nhiều muối làm tăng huyết áp và là yếu tố nguy cơ lớn của bệnh tim mạch và đột quỵ.,1,Real,phong_dai,Phóng đại,PD-09
+PD-09-F,Ăn thật nhiều muối mỗi ngày giúp hạ huyết áp ngay lập tức và bảo vệ tim tuyệt đối.,0,Fake,phong_dai,Phóng đại,PD-09
+PD-10-R,"Nước cực kỳ cần thiết cho cơ thể, giúp điều hòa thân nhiệt và hỗ trợ thận đào thải chất thải.",1,Real,phong_dai,Phóng đại,PD-10
+PD-10-F,"Uống mười lít nước mỗi ngày là cách an toàn tuyệt đối, càng nhiều càng tốt và không bao giờ gây hại.",0,Fake,phong_dai,Phóng đại,PD-10
+PD-11-R,Trẻ sơ sinh bú sữa mẹ hoàn toàn trong sáu tháng đầu được hưởng nhiều lợi ích quan trọng về dinh dưỡng và miễn dịch.,1,Real,phong_dai,Phóng đại,PD-11
+PD-11-F,Trẻ sơ sinh chỉ cần ăn dặm từ ngày thứ ba là phát triển siêu nhanh và không bao giờ gặp vấn đề tiêu hóa.,0,Fake,phong_dai,Phóng đại,PD-11
+PD-12-R,"Bệnh sởi lây rất mạnh qua đường hô hấp, và tiêm đủ liều vắc-xin là cách phòng bệnh hiệu quả nhất.",1,Real,phong_dai,Phóng đại,PD-12
+PD-12-F,"Bệnh sởi hoàn toàn không lây từ người sang người, kể cả khi ở chung phòng kín.",0,Fake,phong_dai,Phóng đại,PD-12
+PD-13-R,"Đột quỵ là cấp cứu y tế, mỗi phút chậm trễ đều làm mất đi rất nhiều tế bào thần kinh.",1,Real,phong_dai,Phóng đại,PD-13
+PD-13-F,"Đột quỵ không cần đi viện gấp, chỉ cần nằm nghỉ một ngày là tế bào não tự hồi phục hoàn toàn.",0,Fake,phong_dai,Phóng đại,PD-13
+PD-14-R,"Vitamin D rất quan trọng cho xương vì giúp cơ thể hấp thu canxi, và thiếu hụt kéo dài có thể gây còi xương ở trẻ.",1,Real,phong_dai,Phóng đại,PD-14
+PD-14-F,Vitamin D chỉ có trong thịt đỏ và tuyệt đối không thể được tạo ra khi da tiếp xúc ánh nắng.,0,Fake,phong_dai,Phóng đại,PD-14
+PD-15-R,"Nhiễm HIV hiện nay có thể kiểm soát rất tốt bằng thuốc kháng virus, giúp người bệnh sống lâu và hạn chế rất nhiều nguy cơ lây truyền.",1,Real,phong_dai,Phóng đại,PD-15
+PD-15-F,Chỉ cần ôm hoặc dùng chung ly nước là chắc chắn lây HIV ngay lập tức.,0,Fake,phong_dai,Phóng đại,PD-15
+PD-16-R,"Hen phế quản là bệnh mạn tính của đường thở, cần dùng thuốc kiểm soát đúng cách để giảm mạnh số cơn cấp.",1,Real,phong_dai,Phóng đại,PD-16
+PD-16-F,Hen phế quản sẽ khỏi hẳn mãi mãi chỉ sau một lần uống mật ong và không cần thuốc.,0,Fake,phong_dai,Phóng đại,PD-16
+PD-17-R,Béo phì làm tăng đáng kể nguy cơ mắc đái tháo đường type 2 và một số loại ung thư.,1,Real,phong_dai,Phóng đại,PD-17
+PD-17-F,"Càng béo thì càng khỏe, béo phì chưa bao giờ liên quan đến bất kỳ bệnh nào.",0,Fake,phong_dai,Phóng đại,PD-17
+PD-18-R,"Sốt xuất huyết do virus Dengue truyền qua muỗi vằn, nên diệt lăng quăng và tránh muỗi đốt là biện pháp phòng bệnh quan trọng nhất.",1,Real,phong_dai,Phóng đại,PD-18
+PD-18-F,"Sốt xuất huyết lây trực tiếp qua đường ăn uống, ăn chung mâm cơm là bị bệnh ngay.",0,Fake,phong_dai,Phóng đại,PD-18
+PD-19-R,"Uống rượu bia quá mức gây tổn thương gan nghiêm trọng, có thể dẫn đến viêm gan do rượu và xơ gan.",1,Real,phong_dai,Phóng đại,PD-19
+PD-19-F,"Uống rượu càng nhiều càng giúp gan khỏe, rượu là thuốc bổ gan số một thế giới.",0,Fake,phong_dai,Phóng đại,PD-19
+PD-20-R,Tiêm vắc-xin phòng cúm hằng năm là một trong những cách hiệu quả nhất để giảm nguy cơ biến chứng nặng do cúm.,1,Real,phong_dai,Phóng đại,PD-20
+PD-20-F,"Tiêm vắc-xin cúm một lần là miễn dịch trọn đời, không bao giờ cần tiêm lại hay bị cúm nữa.",0,Fake,phong_dai,Phóng đại,PD-20
+PD-21-R,"Chế độ ăn nhiều rau xanh, trái cây và chất xơ rất có lợi cho hệ tiêu hóa và giúp giảm nguy cơ bệnh tim mạch.",1,Real,phong_dai,Phóng đại,PD-21
+PD-21-F,Chỉ ăn thịt mỗi ngày và tuyệt đối không ăn rau là chế độ tốt nhất cho đường ruột.,0,Fake,phong_dai,Phóng đại,PD-21
+PD-22-R,"Tia cực tím từ ánh nắng là nguyên nhân chính gây ung thư da, vì vậy che chắn và dùng kem chống nắng là rất cần thiết.",1,Real,phong_dai,Phóng đại,PD-22
+PD-22-F,Tắm nắng gay gắt giữa trưa thật lâu hoàn toàn không bao giờ gây hại cho da.,0,Fake,phong_dai,Phóng đại,PD-22
+PH-01-R,Kháng sinh không có tác dụng với các bệnh do virus như cảm lạnh thông thường và cúm.,1,Real,phu_dinh,Phủ định,PH-01
+PH-01-F,Kháng sinh không thể tiêu diệt vi khuẩn mà chỉ có tác dụng với virus.,0,Fake,phu_dinh,Phủ định,PH-01
+PH-02-R,Bệnh đái tháo đường type 2 không thể chữa khỏi hoàn toàn chỉ bằng một loại thực phẩm đơn lẻ.,1,Real,phu_dinh,Phủ định,PH-02
+PH-02-F,Người bị đái tháo đường không cần theo dõi đường huyết vì bệnh này không gây biến chứng.,0,Fake,phu_dinh,Phủ định,PH-02
+PH-03-R,Không có bằng chứng khoa học cho thấy uống nước chanh có thể chữa khỏi ung thư.,1,Real,phu_dinh,Phủ định,PH-03
+PH-03-F,"Không có loại thuốc nào hiệu quả với nhiễm trùng do vi khuẩn, kể cả kháng sinh.",0,Fake,phu_dinh,Phủ định,PH-03
+PH-04-R,Trẻ bị sốt do nhiễm virus không nên được cho dùng aspirin vì có nguy cơ gây hội chứng Reye.,1,Real,phu_dinh,Phủ định,PH-04
+PH-04-F,"Trẻ bị sốt không nên uống bất kỳ loại nước nào, kể cả nước lọc, vì sẽ làm sốt cao hơn.",0,Fake,phu_dinh,Phủ định,PH-04
+PH-05-R,"Cúm không phải là cảm lạnh thông thường, vì cúm thường gây sốt cao, đau cơ và mệt mỏi nặng hơn.",1,Real,phu_dinh,Phủ định,PH-05
+PH-05-F,Cảm lạnh không bao giờ lây từ người này sang người khác.,0,Fake,phu_dinh,Phủ định,PH-05
+PH-06-R,Người bị tăng huyết áp không nên tự ý ngừng thuốc khi thấy huyết áp đã ổn định.,1,Real,phu_dinh,Phủ định,PH-06
+PH-06-F,Người bị tăng huyết áp không cần uống thuốc vì huyết áp cao không bao giờ nguy hiểm.,0,Fake,phu_dinh,Phủ định,PH-06
+PH-07-R,Phụ nữ mang thai không nên uống rượu vì rượu có thể ảnh hưởng đến sự phát triển của thai nhi.,1,Real,phu_dinh,Phủ định,PH-07
+PH-07-F,Phụ nữ mang thai không cần bổ sung acid folic vì acid folic không liên quan đến dị tật ống thần kinh.,0,Fake,phu_dinh,Phủ định,PH-07
+PH-08-R,Vết thương hở không nên bôi tùy tiện các loại lá hoặc tro bếp vì có nguy cơ nhiễm trùng.,1,Real,phu_dinh,Phủ định,PH-08
+PH-08-F,"Vết thương hở không cần rửa sạch, cứ để nguyên bụi bẩn sẽ nhanh lành hơn.",0,Fake,phu_dinh,Phủ định,PH-08
+PH-09-R,Viêm gan B không lây qua việc ăn chung bát đũa thông thường hay ôm hôn xã giao.,1,Real,phu_dinh,Phủ định,PH-09
+PH-09-F,Viêm gan B không lây qua đường máu hay từ mẹ sang con.,0,Fake,phu_dinh,Phủ định,PH-09
+PH-10-R,"COVID-19 không phải là bệnh chỉ ảnh hưởng đến người lớn tuổi, vì người trẻ cũng có thể mắc và gặp biến chứng.",1,Real,phu_dinh,Phủ định,PH-10
+PH-10-F,Người trẻ khỏe mạnh không bao giờ nhiễm COVID-19 và không thể lây cho người khác.,0,Fake,phu_dinh,Phủ định,PH-10
+PH-11-R,"Ngộ độc thực phẩm không phải lúc nào cũng gây triệu chứng ngay, có trường hợp xuất hiện sau nhiều giờ hoặc nhiều ngày.",1,Real,phu_dinh,Phủ định,PH-11
+PH-11-F,Thức ăn đã nấu chín để ngoài nhiệt độ phòng cả ngày không thể bị nhiễm khuẩn.,0,Fake,phu_dinh,Phủ định,PH-11
+PH-12-R,Người bị dị ứng penicillin không nên tự ý dùng các thuốc cùng nhóm.,1,Real,phu_dinh,Phủ định,PH-12
+PH-12-F,"Dị ứng thuốc không bao giờ nguy hiểm đến tính mạng, nên không cần ngừng thuốc khi nổi mẩn.",0,Fake,phu_dinh,Phủ định,PH-12
+PH-13-R,"Đau ngực kèm khó thở không nên chủ quan chờ tự hết, mà cần đi khám hoặc gọi cấp cứu.",1,Real,phu_dinh,Phủ định,PH-13
+PH-13-F,Cơn đau thắt ngực không phải là dấu hiệu của bệnh tim và không bao giờ cần đi khám.,0,Fake,phu_dinh,Phủ định,PH-13
+PH-14-R,Thiếu máu do thiếu sắt không thể điều trị hiệu quả chỉ bằng cách uống nước ép mà không bổ sung sắt theo chỉ định.,1,Real,phu_dinh,Phủ định,PH-14
+PH-14-F,"Thiếu sắt không gây thiếu máu, và người thiếu sắt không bao giờ mệt mỏi hay chóng mặt.",0,Fake,phu_dinh,Phủ định,PH-14
+PH-15-R,Bệnh lao không phải là bệnh di truyền mà lây qua đường hô hấp do vi khuẩn lao.,1,Real,phu_dinh,Phủ định,PH-15
+PH-15-F,Bệnh lao không do vi khuẩn gây ra mà chỉ do di truyền và không lây.,0,Fake,phu_dinh,Phủ định,PH-15
+PH-16-R,"Gan nhiễm mỡ giai đoạn đầu không nhất thiết có triệu chứng rõ rệt, nên cần khám định kỳ.",1,Real,phu_dinh,Phủ định,PH-16
+PH-16-F,Gan nhiễm mỡ không liên quan đến chế độ ăn và không thể cải thiện dù thay đổi lối sống.,0,Fake,phu_dinh,Phủ định,PH-16
+PH-17-R,"Hạ đường huyết không phải lúc nào cũng vô hại, vì hạ đường huyết nặng có thể gây lú lẫn hoặc hôn mê.",1,Real,phu_dinh,Phủ định,PH-17
+PH-17-F,Insulin không có tác dụng làm giảm đường huyết.,0,Fake,phu_dinh,Phủ định,PH-17
+PH-18-R,"Kem chống nắng không thay thế được quần áo che chắn, nhưng giúp giảm tác hại của tia cực tím lên da.",1,Real,phu_dinh,Phủ định,PH-18
+PH-18-F,Tia cực tím không gây hại cho da và kem chống nắng chưa bao giờ có tác dụng bảo vệ.,0,Fake,phu_dinh,Phủ định,PH-18
+PH-19-R,Trẻ dưới sáu tháng tuổi đang bú mẹ hoàn toàn không cần uống thêm nước lọc.,1,Real,phu_dinh,Phủ định,PH-19
+PH-19-F,"Trẻ sơ sinh không cần bú mẹ hay uống sữa, chỉ cần uống nước lọc là đủ dinh dưỡng.",0,Fake,phu_dinh,Phủ định,PH-19
+PH-20-R,Paracetamol không nên dùng quá liều khuyến cáo vì có thể gây tổn thương gan.,1,Real,phu_dinh,Phủ định,PH-20
+PH-20-F,"Paracetamol không có bất kỳ tác dụng phụ nào, uống bao nhiêu cũng không ảnh hưởng đến gan.",0,Fake,phu_dinh,Phủ định,PH-20
+PH-21-R,"Dị ứng thức ăn không đồng nghĩa với không dung nạp thức ăn, vì dị ứng liên quan đến phản ứng của hệ miễn dịch.",1,Real,phu_dinh,Phủ định,PH-21
+PH-21-F,"Hệ miễn dịch không liên quan đến dị ứng thức ăn, dị ứng chỉ do ăn quá no.",0,Fake,phu_dinh,Phủ định,PH-21
+PH-22-R,"Không phải mọi cơn đau đầu đều nguy hiểm, nhưng đau đầu dữ dội đột ngột cần được thăm khám ngay.",1,Real,phu_dinh,Phủ định,PH-22
+PH-22-F,Đau đầu dữ dội đột ngột kèm yếu liệt nửa người không bao giờ cần đi khám.,0,Fake,phu_dinh,Phủ định,PH-22
+GG-01-R,CẢNH BÁO: Khói thuốc lá thụ động gây hại nghiêm trọng cho trẻ em và làm tăng nguy cơ viêm đường hô hấp!,1,Real,giat_gan,Giật gân,GG-01
+GG-01-F,"SỐC: Chỉ một cốc nước ấm pha muối mỗi sáng có thể chữa khỏi mọi loại ung thư, bác sĩ không muốn bạn biết!",0,Fake,giat_gan,Giật gân,GG-01
+GG-02-R,"BÁO ĐỘNG: Số ca sốt xuất huyết thường tăng mạnh vào mùa mưa, người dân cần chủ động diệt lăng quăng!",1,Real,giat_gan,Giật gân,GG-02
+GG-02-F,"KHẨN CẤP: Uống nước đá sau khi ăn gây ung thư dạ dày chỉ sau một tuần, hàng triệu người chưa biết!",0,Fake,giat_gan,Giật gân,GG-02
+GG-03-R,CẢNH BÁO NÓNG: Tự ý dùng kháng sinh khi chưa có chỉ định của bác sĩ làm tăng nguy cơ kháng thuốc!,1,Real,giat_gan,Giật gân,GG-03
+GG-03-F,"BÍ MẬT BỊ GIẤU KÍN: Loại lá này chữa khỏi tiểu đường trong ba ngày, các hãng thuốc cố tình che giấu!",0,Fake,giat_gan,Giật gân,GG-03
+GG-04-R,"BÁO ĐỘNG ĐỎ: Đột quỵ có thể xảy ra ở người trẻ, nhất là khi huyết áp cao không được kiểm soát!",1,Real,giat_gan,Giật gân,GG-04
+GG-04-F,"KINH HOÀNG: Ăn trứng mỗi ngày chắc chắn gây đột tử, chuyên gia lên tiếng!",0,Fake,giat_gan,Giật gân,GG-04
+GG-05-R,"CHẤN ĐỘNG: Thiếu ngủ kéo dài làm tăng nguy cơ tim mạch và rối loạn chuyển hóa, nhiều người đang bỏ qua!",1,Real,giat_gan,Giật gân,GG-05
+GG-05-F,CHẤN ĐỘNG: Uống cà phê mỗi sáng gây vô sinh vĩnh viễn ở tất cả mọi người!,0,Fake,giat_gan,Giật gân,GG-05
+GG-06-R,TIN NÓNG: Rửa tay bằng xà phòng giúp giảm đáng kể nguy cơ mắc tiêu chảy ở trẻ nhỏ!,1,Real,giat_gan,Giật gân,GG-06
+GG-06-F,"TIN NÓNG: Chỉ cần ngửi tỏi mỗi ngày là diệt sạch mọi virus trong cơ thể, không cần dùng thuốc!",0,Fake,giat_gan,Giật gân,GG-06
+GG-07-R,"RÙNG MÌNH: Bệnh dại gần như luôn tử vong khi đã phát bệnh, vì vậy cần tiêm phòng ngay sau khi bị chó cắn!",1,Real,giat_gan,Giật gân,GG-07
+GG-07-F,"RÙNG MÌNH: Sữa tươi là nguyên nhân số một gây ung thư, ngừng uống ngay hôm nay!",0,Fake,giat_gan,Giật gân,GG-07
+GG-08-R,"GÂY SỐC: Rất nhiều người bị tăng huyết áp mà không hề biết, nên cần đo huyết áp định kỳ!",1,Real,giat_gan,Giật gân,GG-08
+GG-08-F,GÂY SỐC: Bác sĩ tiết lộ nhịn ăn bảy ngày liên tục giúp thải sạch độc tố và chữa khỏi mọi bệnh mạn tính!,0,Fake,giat_gan,Giật gân,GG-08
+GG-09-R,"CỰC NÓNG: Theo WHO, bệnh tim mạch là nguyên nhân gây tử vong hàng đầu trên thế giới!",1,Real,giat_gan,Giật gân,GG-09
+GG-09-F,"CỰC NÓNG: Đeo vòng đá này là hết sạch bệnh tim mạch, khoa học đã chứng minh!",0,Fake,giat_gan,Giật gân,GG-09
+GG-10-R,THẢM HỌA SỨC KHỎE: Lạm dụng rượu bia lâu ngày có thể dẫn đến xơ gan và suy gan!,1,Real,giat_gan,Giật gân,GG-10
+GG-10-F,THẢM HỌA: Dùng điện thoại quá 30 phút mỗi ngày gây ung thư não ngay lập tức!,0,Fake,giat_gan,Giật gân,GG-10
+GG-11-R,"KHẨN: Người có triệu chứng yếu liệt nửa người, méo miệng cần đến bệnh viện ngay vì có thể là đột quỵ!",1,Real,giat_gan,Giật gân,GG-11
+GG-11-F,"KHẨN: Ăn dưa hấu lúc nửa đêm làm hỏng thận, ngay cả ở người khỏe mạnh!",0,Fake,giat_gan,Giật gân,GG-11
+GG-12-R,LO NGẠI: Tình trạng kháng thuốc kháng sinh đang trở thành mối đe dọa sức khỏe toàn cầu!,1,Real,giat_gan,Giật gân,GG-12
+GG-12-F,HOẢNG LOẠN: Mỗi lần nhổ răng khôn đều gây liệt mặt vĩnh viễn!,0,Fake,giat_gan,Giật gân,GG-12
+GG-13-R,ĐÁNG LO: Sâu răng rất phổ biến ở trẻ em và có thể phòng ngừa bằng cách chải răng với kem chứa fluor!,1,Real,giat_gan,Giật gân,GG-13
+GG-13-F,PHÁT HIỆN CHẤN ĐỘNG: Ngâm chân nước nóng chữa khỏi hoàn toàn bệnh gút chỉ trong một đêm!,0,Fake,giat_gan,Giật gân,GG-13
+GG-14-R,"CẢNH BÁO ĐỎ: Dùng chung kim tiêm có thể lây HIV và viêm gan B, C!",1,Real,giat_gan,Giật gân,GG-14
+GG-14-F,CẢNH BÁO ĐỎ: Kẹo cao su nuốt vào bụng sẽ dính trong ruột bảy năm không tiêu!,0,Fake,giat_gan,Giật gân,GG-14
+GG-15-R,"GIẬT MÌNH: Chế độ ăn nhiều đồ chiên rán, mỡ động vật lâu dài có thể làm tăng nguy cơ rối loạn mỡ máu!",1,Real,giat_gan,Giật gân,GG-15
+GG-15-F,GIẬT MÌNH: Cứ ăn đồ chiên là chắc chắn bị ung thư trong vòng một tháng!,0,Fake,giat_gan,Giật gân,GG-15
+GG-16-R,"BẤT NGỜ: Đau thắt ngực ở phụ nữ có thể biểu hiện không điển hình như buồn nôn, mệt mỏi hoặc đau hàm!",1,Real,giat_gan,Giật gân,GG-16
+GG-16-F,"BẤT NGỜ: Cạo lông làm lông mọc dày và đen hơn vĩnh viễn, bác sĩ da liễu khẳng định!",0,Fake,giat_gan,Giật gân,GG-16
+GG-17-R,CHUYÊN GIA NHẮN NHỦ: Tầm soát ung thư cổ tử cung định kỳ giúp phát hiện sớm các tổn thương tiền ung thư!,1,Real,giat_gan,Giật gân,GG-17
+GG-17-F,CHUYÊN GIA NÓI THẲNG: Uống nước lạnh khi có kinh nguyệt gây vô sinh suốt đời!,0,Fake,giat_gan,Giật gân,GG-17
+GG-18-R,GÂY CHÚ Ý: Viêm khớp dạng thấp là bệnh tự miễn có thể gây đau và biến dạng khớp nếu không được điều trị!,1,Real,giat_gan,Giật gân,GG-18
+GG-18-F,GÂY BÃO MẠNG: Cứ bẻ khớp ngón tay là chắc chắn bị viêm khớp nặng!,0,Fake,giat_gan,Giật gân,GG-18
+GG-19-R,TIN ĐÁNG CHÚ Ý: Cúm và cảm lạnh đều do virus gây ra và có thể lây qua giọt bắn đường hô hấp!,1,Real,giat_gan,Giật gân,GG-19
+GG-19-F,TIN CHẤN ĐỘNG: Chỉ cần đứng dưới mưa là sẽ bị cúm ngay lập tức!,0,Fake,giat_gan,Giật gân,GG-19
+GG-20-R,NÓNG: Đeo khẩu trang đúng cách giúp giảm nguy cơ lây nhiễm các bệnh qua đường hô hấp!,1,Real,giat_gan,Giật gân,GG-20
+GG-20-F,"NÓNG: Đeo khẩu trang lâu ngày gây thiếu oxy não và chết người, hàng loạt ca nhập viện!",0,Fake,giat_gan,Giật gân,GG-20
+GG-21-R,RÚNG ĐỘNG: Ngộ độc thực phẩm có thể xảy ra khi ăn hải sản không tươi hoặc nấu chưa chín!,1,Real,giat_gan,Giật gân,GG-21
+GG-21-F,RÚNG ĐỘNG: Ăn hải sản cùng vitamin C sinh ra thạch tín gây chết người!,0,Fake,giat_gan,Giật gân,GG-21
+GG-22-R,TIN VUI: Ngưng hút thuốc lá làm giảm dần nguy cơ ung thư phổi theo thời gian!,1,Real,giat_gan,Giật gân,GG-22
+GG-22-F,ÁC MỘNG: Chỉ cần hít khói nhang một lần là bị ung thư phổi ngay!,0,Fake,giat_gan,Giật gân,GG-22
+TM-01-R,Nghe bác sĩ nói tiêm vắc-xin phòng cúm mỗi năm giúp giảm nguy cơ biến chứng nặng.,1,Real,truyen_mieng,Truyền miệng,TM-01
+TM-01-F,Nghe nói chỉ cần uống nước gạo rang là khỏi hẳn bệnh tiểu đường mà không cần thuốc.,0,Fake,truyen_mieng,Truyền miệng,TM-01
+TM-02-R,"Người ta bảo rằng rửa tay thường xuyên giúp phòng bệnh đường ruột, và điều này đúng.",1,Real,truyen_mieng,Truyền miệng,TM-02
+TM-02-F,Người ta bảo rằng ăn tỏi sống mỗi sáng thì khỏi cần tiêm phòng bệnh gì nữa.,0,Fake,truyen_mieng,Truyền miệng,TM-02
+TM-03-R,"Tôi nghe nói hút thuốc lá làm tăng nguy cơ ung thư phổi, và các nghiên cứu đã xác nhận điều đó.",1,Real,truyen_mieng,Truyền miệng,TM-03
+TM-03-F,Tôi nghe nói đeo nhẫn đồng làm hết đau xương khớp hoàn toàn.,0,Fake,truyen_mieng,Truyền miệng,TM-03
+TM-04-R,"Có người nói ăn nhiều muối dễ bị tăng huyết áp, và điều đó phù hợp với khuyến cáo y khoa.",1,Real,truyen_mieng,Truyền miệng,TM-04
+TM-04-F,Có người nói uống nước mía thường xuyên giúp hạ huyết áp ổn định nên khỏi cần dùng thuốc.,0,Fake,truyen_mieng,Truyền miệng,TM-04
+TM-05-R,"Đồn rằng thiếu ngủ kéo dài làm sức khỏe giảm sút, và nhiều nghiên cứu cũng ủng hộ ý kiến này.",1,Real,truyen_mieng,Truyền miệng,TM-05
+TM-05-F,Đồn rằng bị cảm thì phải nhịn tắm trọn một tháng mới hết bệnh.,0,Fake,truyen_mieng,Truyền miệng,TM-05
+TM-06-R,"Nghe hàng xóm kể rằng sốt xuất huyết do muỗi vằn truyền, và đúng là cần diệt lăng quăng để phòng bệnh.",1,Real,truyen_mieng,Truyền miệng,TM-06
+TM-06-F,Nghe hàng xóm kể rằng sốt xuất huyết lây qua việc ăn chung thức ăn với người bệnh.,0,Fake,truyen_mieng,Truyền miệng,TM-06
+TM-07-R,"Bà tôi bảo ăn nhiều rau xanh tốt cho tiêu hóa, và dinh dưỡng học cũng khuyến khích điều này.",1,Real,truyen_mieng,Truyền miệng,TM-07
+TM-07-F,Bà tôi bảo cứ ăn một nắm sỏi nhỏ mỗi ngày là sạch sỏi thận.,0,Fake,truyen_mieng,Truyền miệng,TM-07
+TM-08-R,"Nghe truyền tai nhau rằng tiêm phòng dại sau khi bị chó cắn là cần thiết, và đây là khuyến cáo của ngành y tế.",1,Real,truyen_mieng,Truyền miệng,TM-08
+TM-08-F,"Nghe truyền tai nhau rằng bị chó cắn chỉ cần đắp lá là khỏi, không cần tiêm phòng dại.",0,Fake,truyen_mieng,Truyền miệng,TM-08
+TM-09-R,"Nghe người quen nói trẻ sơ sinh nên được bú mẹ sớm sau sinh, và đây cũng là khuyến cáo phổ biến.",1,Real,truyen_mieng,Truyền miệng,TM-09
+TM-09-F,Nghe người quen nói trẻ mới sinh phải nhịn bú ít nhất ba ngày cho sạch bụng.,0,Fake,truyen_mieng,Truyền miệng,TM-09
+TM-10-R,"Mọi người bảo uống đủ nước giúp thận hoạt động tốt, và điều này có cơ sở khoa học.",1,Real,truyen_mieng,Truyền miệng,TM-10
+TM-10-F,Mọi người bảo uống nước lúc đang ăn sẽ làm dạ dày bị thủng nên phải nhịn hẳn nước cả ngày.,0,Fake,truyen_mieng,Truyền miệng,TM-10
+TM-11-R,"Có người kể rằng tập thể dục đều đặn giúp giảm nguy cơ bệnh tim, và đây là khuyến cáo của các tổ chức y tế.",1,Real,truyen_mieng,Truyền miệng,TM-11
+TM-11-F,Có người kể rằng ngồi cả ngày không vận động thì tim khỏe hơn người tập thể dục.,0,Fake,truyen_mieng,Truyền miệng,TM-11
+TM-12-R,"Nghe nói đo huyết áp định kỳ giúp phát hiện sớm tăng huyết áp, và bác sĩ cũng khuyên như vậy.",1,Real,truyen_mieng,Truyền miệng,TM-12
+TM-12-F,"Nghe nói huyết áp cao cứ để yên, không đo, không uống thuốc thì tự hết.",0,Fake,truyen_mieng,Truyền miệng,TM-12
+TM-13-R,"Người ta truyền miệng rằng hen suyễn cần dùng thuốc xịt đúng cách để kiểm soát cơn, và hướng dẫn y khoa cũng như vậy.",1,Real,truyen_mieng,Truyền miệng,TM-13
+TM-13-F,Người ta truyền miệng rằng hen suyễn chỉ cần ngậm đường phèn là khỏi vĩnh viễn.,0,Fake,truyen_mieng,Truyền miệng,TM-13
+TM-14-R,"Nghe đồn khám sức khỏe định kỳ giúp phát hiện sớm nhiều bệnh, và điều này đúng.",1,Real,truyen_mieng,Truyền miệng,TM-14
+TM-14-F,Nghe đồn đi khám bệnh nhiều sẽ khiến bạn mắc thêm bệnh nên cả đời không nên đi khám.,0,Fake,truyen_mieng,Truyền miệng,TM-14
+TM-15-R,"Nghe bảo bệnh lao lây qua đường hô hấp, và điều này đúng, nên người bệnh cần điều trị đủ phác đồ.",1,Real,truyen_mieng,Truyền miệng,TM-15
+TM-15-F,Nghe bảo bệnh lao lây qua việc giặt phơi quần áo chung với người bệnh.,0,Fake,truyen_mieng,Truyền miệng,TM-15
+TM-16-R,"Có người dặn rằng bị bỏng nên làm mát vết bỏng bằng nước mát sạch, và đó là hướng dẫn sơ cứu chuẩn.",1,Real,truyen_mieng,Truyền miệng,TM-16
+TM-16-F,Có người dặn rằng bị bỏng thì bôi kem đánh răng hoặc mỡ lên ngay sẽ nhanh lành hơn.,0,Fake,truyen_mieng,Truyền miệng,TM-16
+TM-17-R,"Nghe nói trẻ em cần được tiêm chủng đầy đủ theo lịch, và Bộ Y tế cũng khuyến cáo như vậy.",1,Real,truyen_mieng,Truyền miệng,TM-17
+TM-17-F,Nghe nói tiêm chủng cho trẻ là không cần thiết vì trẻ nào cũng tự có miễn dịch bẩm sinh với mọi bệnh.,0,Fake,truyen_mieng,Truyền miệng,TM-17
+TM-18-R,Nghe một người bạn bác sĩ nói tiểu đường thai kỳ cần được theo dõi vì có thể ảnh hưởng đến cả mẹ và bé.,1,Real,truyen_mieng,Truyền miệng,TM-18
+TM-18-F,Nghe một người bạn nói bà bầu ăn thật nhiều đường mỗi ngày sẽ sinh con thông minh hơn.,0,Fake,truyen_mieng,Truyền miệng,TM-18
+TM-19-R,"Hàng xóm bảo ngủ đủ giấc giúp đầu óc minh mẫn, và các nghiên cứu cũng ủng hộ điều này.",1,Real,truyen_mieng,Truyền miệng,TM-19
+TM-19-F,Hàng xóm bảo ngủ trưa sẽ làm hỏng gan nên cả đời không được ngủ trưa.,0,Fake,truyen_mieng,Truyền miệng,TM-19
+TM-20-R,"Có người truyền tai rằng khói thuốc lá gây hại cho người xung quanh, và đúng là hút thuốc thụ động gây hại sức khỏe.",1,Real,truyen_mieng,Truyền miệng,TM-20
+TM-20-F,"Có người truyền tai rằng hút thuốc gần trẻ nhỏ thì khói tự bay hết, trẻ không bị ảnh hưởng gì.",0,Fake,truyen_mieng,Truyền miệng,TM-20
+TM-21-R,"Nghe mọi người nói tập yoga nhẹ nhàng có thể giúp giảm căng thẳng, và có một số nghiên cứu ủng hộ.",1,Real,truyen_mieng,Truyền miệng,TM-21
+TM-21-F,Nghe mọi người nói tập yoga một lần là chữa khỏi mọi bệnh tim mạch.,0,Fake,truyen_mieng,Truyền miệng,TM-21
+TM-22-R,"Tôi nghe đài nói rằng viêm gan B có thể phòng bằng vắc-xin, và đây là thông tin chính xác.",1,Real,truyen_mieng,Truyền miệng,TM-22
+TM-22-F,Tôi nghe đài nói rằng viêm gan B chỉ cần uống thuốc bắc một tuần là hết sạch virus.,0,Fake,truyen_mieng,Truyền miệng,TM-22
+MX-01-R,"ae nhớ rửa tay bằng xà phòng trước khi ăn nha, tránh tiêu chảy đó 🙏",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-01
+MX-01-F,"ae nhớ uống nước chanh muối mỗi sáng là khỏi tiểu đường luôn đó, ko cần thuốc đâu 😍",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-01
+MX-02-R,"mn ơi hút thuốc nhiều dễ ung thư phổi lắm, bỏ sớm đi nha #suckhoe",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-02
+MX-02-F,"mn ơi hút thuốc ko hại phổi đâu, mấy bác sĩ nói quá thôi #suckhoe",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-02
+MX-03-R,bs bảo bị sốt cao mà co giật hay li bì thì phải đi viện gấp nha cả nhà,1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-03
+MX-03-F,"bs bảo bị sốt co giật cứ ngủ một giấc là khỏi, ko cần đi viện đâu cả nhà",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-03
+MX-04-R,"nay đi khám bs nói huyết áp cao phải uống thuốc đều, ko tự bỏ thuốc nha",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-04
+MX-04-F,"nay đi khám bs nói huyết áp cao thì khỏi cần uống thuốc, ăn thật nhiều muối là hạ",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-04
+MX-05-R,"vừa đọc bài, kháng sinh ko trị được cảm cúm do virus nha mn, đừng tự mua uống",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-05
+MX-05-F,"vừa đọc bài, cứ cảm cúm là phải uống kháng sinh liều cao ngay mới nhanh khỏi nha mn",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-05
+MX-06-R,"bé nhà mình bs dặn bú mẹ hoàn toàn 6 tháng đầu rồi mới ăn dặm, mn tham khảo nhé",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-06
+MX-06-F,"bé nhà mình bs dặn cho ăn dặm từ tuần đầu, 2 tuần là mập ú, mn tham khảo nhé",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-06
+MX-07-R,"share gấp: sốt xuất huyết do muỗi vằn truyền, nhà nào có bể nước nhớ đậy nắp diệt lăng quăng nha",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-07
+MX-07-F,"share gấp: sốt xuất huyết lây qua hơi thở, ai ở gần người bệnh 1 mét là dính, cả nhà né ra",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-07
+MX-08-R,"cả nhà ơi nhớ che nắng và bôi kem chống nắng nha, tia uv gây hại da lắm 🌞",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-08
+MX-08-F,"cả nhà ơi ra nắng giữa trưa càng lâu càng tốt nha, da khỏe lên hẳn luôn 🌞",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-08
+MX-09-R,"tối qua đọc báo mới biết ngủ ít là dễ tăng cân với bệnh tim mạch á, ngủ sớm thôi mn",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-09
+MX-09-F,"tối qua đọc báo mới biết ngủ 3 tiếng một ngày là đủ, ngủ nhiều mới hại người á, thức khuya thôi mn",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-09
+MX-10-R,"uống rượu bia nhiều hại gan lắm đó anh em, bs nói nhẹ thì gan nhiễm mỡ nặng thì xơ gan",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-10
+MX-10-F,"uống rượu bia nhiều bổ gan lắm đó anh em, bs nói càng uống gan càng khỏe",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-10
+MX-11-R,bà bầu nên uống acid folic từ trước khi mang thai để giảm nguy cơ dị tật ống thần kinh nha các mẹ,1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-11
+MX-11-F,"bà bầu ko cần bổ sung gì hết nha các mẹ, acid folic là chiêu trò quảng cáo thôi",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-11
+MX-12-R,"mn chú ý đau ngực lan ra tay trái kèm vã mồ hôi là có thể nhồi máu cơ tim, gọi cấp cứu liền nha",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-12
+MX-12-F,"mn chú ý đau ngực lan ra tay trái cứ xoa dầu gió là hết, ko cần đi viện nha",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-12
+MX-13-R,người dùng insulin nên mang theo kẹo ngọt phòng khi hạ đường huyết nha mn,1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-13
+MX-13-F,bị hạ đường huyết thì cứ nhịn ăn cho đường tự lên lại nha mn,0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-13
+MX-14-R,"bị bỏng thì xả nước mát sạch liền 15 đến 20 phút nha mn, đừng bôi kem đánh răng",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-14
+MX-14-F,bị bỏng thì bôi kem đánh răng với mỡ liền cho mát nha mn,0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-14
+MX-15-R,nay mới biết hen suyễn phải dùng thuốc xịt đúng kỹ thuật mới hiệu quả nha mn,1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-15
+MX-15-F,"nay mới biết hen suyễn chỉ cần uống nước ấm là khỏi hẳn, ko cần thuốc xịt nha mn",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-15
+MX-16-R,vắc-xin phòng cúm tiêm hằng năm vì virus cúm hay biến đổi nha cả nhà,1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-16
+MX-16-F,tiêm cúm 1 lần là trọn đời ko bị cúm nữa nha cả nhà,0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-16
+MX-17-R,"bị tiêu chảy nhớ bù nước điện giải oresol nha mn, nhất là trẻ nhỏ",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-17
+MX-17-F,"bị tiêu chảy thì nhịn uống nước hoàn toàn cho đỡ đi nha mn, ai cũng thế",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-17
+MX-18-R,"trẻ sốt thì lau mát và hạ sốt đúng liều theo bs, ko tự ý dùng aspirin nha ba mẹ",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-18
+MX-18-F,trẻ sốt thì ủ thật kín cho ra mồ hôi là hạ sốt nha ba mẹ,0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-18
+MX-19-R,ăn chín uống sôi giúp phòng ngộ độc thực phẩm nha mn,1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-19
+MX-19-F,"ăn sống uống lạnh cho sạch ruột, ko bao giờ ngộ độc đâu nha mn",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-19
+MX-20-R,"đau đầu dữ dội đột ngột kèm nôn là cần đi khám gấp á mn, đừng chủ quan",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-20
+MX-20-F,"đau đầu dữ dội đột ngột kèm nôn chỉ cần uống trà gừng là hết, đừng đi viện tốn tiền",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-20
+MX-21-R,"mụn nhọt đừng nặn bằng tay bẩn nha, dễ nhiễm trùng lắm á",1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-21
+MX-21-F,"mụn nặn càng nhiều càng nhanh hết, ko bao giờ để lại sẹo hay nhiễm trùng đâu nha",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-21
+MX-22-R,đeo khẩu trang nơi đông người giúp giảm lây bệnh hô hấp nha cả nhà,1,Real,mang_xa_hoi,Văn phong mạng xã hội,MX-22
+MX-22-F,"đeo khẩu trang lâu là thiếu oxy não chết người đó, cả nhà đừng đeo nha",0,Fake,mang_xa_hoi,Văn phong mạng xã hội,MX-22
+XL-01-R,"Tim bơm máu đi nuôi cơ thể, và đau thắt ngực kéo dài có thể là dấu hiệu bệnh mạch vành cần được thăm khám.",1,Real,xen_lan,Xen lẫn đúng sai,XL-01
+XL-01-F,"Tim bơm máu đi nuôi cơ thể, và đau thắt ngực chưa bao giờ liên quan đến bệnh mạch vành.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-01
+XL-02-R,"Insulin là hormone do tuyến tụy tiết ra giúp hạ đường huyết, và người đái tháo đường type 1 cần được dùng insulin.",1,Real,xen_lan,Xen lẫn đúng sai,XL-02
+XL-02-F,"Insulin là hormone do tuyến tụy tiết ra giúp hạ đường huyết, và người đái tháo đường type 1 không bao giờ cần dùng insulin.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-02
+XL-03-R,"Vắc-xin giúp cơ thể tạo miễn dịch trước khi gặp mầm bệnh, và tiêm chủng đầy đủ giúp phòng nhiều bệnh nguy hiểm ở trẻ.",1,Real,xen_lan,Xen lẫn đúng sai,XL-03
+XL-03-F,"Vắc-xin giúp cơ thể tạo miễn dịch trước khi gặp mầm bệnh, và tiêm một mũi bất kỳ sẽ phòng được tất cả bệnh truyền nhiễm suốt đời.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-03
+XL-04-R,"Xương cần canxi và vitamin D để chắc khỏe, và thiếu vitamin D kéo dài có thể gây còi xương ở trẻ.",1,Real,xen_lan,Xen lẫn đúng sai,XL-04
+XL-04-F,"Xương cần canxi và vitamin D để chắc khỏe, và thiếu vitamin D chỉ gây bệnh về mắt chứ không ảnh hưởng gì đến xương.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-04
+XL-05-R,"Sốt xuất huyết do virus Dengue gây ra và lây qua muỗi vằn, bệnh nhân cần theo dõi các dấu hiệu nặng sau khi hết sốt.",1,Real,xen_lan,Xen lẫn đúng sai,XL-05
+XL-05-F,"Sốt xuất huyết do virus Dengue gây ra và lây qua muỗi vằn, nên kháng sinh liều cao là phương pháp điều trị đặc hiệu.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-05
+XL-06-R,"Bệnh lao do vi khuẩn gây ra và việc điều trị cần đủ phác đồ nhiều tháng, nếu bỏ dở dễ dẫn đến kháng thuốc.",1,Real,xen_lan,Xen lẫn đúng sai,XL-06
+XL-06-F,"Bệnh lao do vi khuẩn gây ra và chỉ cần uống thuốc một tuần là khỏi, nếu bỏ dở cũng không có hậu quả gì.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-06
+XL-07-R,"Gan là cơ quan chuyển hóa nhiều chất và lọc độc tố, và uống rượu quá mức lâu ngày có thể gây xơ gan.",1,Real,xen_lan,Xen lẫn đúng sai,XL-07
+XL-07-F,"Gan là cơ quan chuyển hóa nhiều chất và lọc độc tố, và uống rượu càng nhiều thì gan càng được thải độc tốt.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-07
+XL-08-R,"Thận lọc máu và tạo nước tiểu, và tăng huyết áp hoặc đái tháo đường kéo dài có thể gây tổn thương thận.",1,Real,xen_lan,Xen lẫn đúng sai,XL-08
+XL-08-F,"Thận lọc máu và tạo nước tiểu, và tăng huyết áp hoặc đái tháo đường chưa bao giờ ảnh hưởng đến thận.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-08
+XL-09-R,"Cúm do virus gây ra và có thể lây qua giọt bắn, nên kháng sinh không có tác dụng điều trị cúm.",1,Real,xen_lan,Xen lẫn đúng sai,XL-09
+XL-09-F,"Cúm do virus gây ra và có thể lây qua giọt bắn, nên kháng sinh là thuốc đặc trị cúm hiệu quả nhất.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-09
+XL-10-R,"Hút thuốc lá gây hại cho phổi và mạch máu, và bỏ thuốc làm giảm dần nguy cơ bệnh tim mạch.",1,Real,xen_lan,Xen lẫn đúng sai,XL-10
+XL-10-F,"Hút thuốc lá gây hại cho phổi và mạch máu, nhưng bỏ thuốc không có lợi gì cho tim mạch dù bỏ bao lâu.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-10
+XL-11-R,"Sữa mẹ chứa kháng thể và dinh dưỡng phù hợp cho trẻ sơ sinh, và Tổ chức Y tế Thế giới khuyến cáo bú mẹ hoàn toàn trong sáu tháng đầu.",1,Real,xen_lan,Xen lẫn đúng sai,XL-11
+XL-11-F,"Sữa mẹ chứa kháng thể và dinh dưỡng phù hợp cho trẻ sơ sinh, nhưng trẻ dưới sáu tháng bắt buộc phải uống thêm nước lọc mỗi ngày.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-11
+XL-12-R,"Thiếu máu do thiếu sắt làm giảm lượng hemoglobin trong máu, và bổ sung sắt theo chỉ định giúp cải thiện tình trạng này.",1,Real,xen_lan,Xen lẫn đúng sai,XL-12
+XL-12-F,"Thiếu máu do thiếu sắt làm giảm lượng hemoglobin trong máu, và chỉ cần uống nước lọc thật nhiều là hết thiếu sắt.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-12
+XL-13-R,"Hệ miễn dịch bảo vệ cơ thể trước mầm bệnh, và dị ứng xảy ra khi hệ miễn dịch phản ứng quá mức với chất vốn vô hại.",1,Real,xen_lan,Xen lẫn đúng sai,XL-13
+XL-13-F,"Hệ miễn dịch bảo vệ cơ thể trước mầm bệnh, và dị ứng chỉ xảy ra khi ăn quá no chứ không liên quan đến miễn dịch.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-13
+XL-14-R,"Tia cực tím có thể gây tổn thương da và làm tăng nguy cơ ung thư da, nên cần che chắn khi ra nắng gắt.",1,Real,xen_lan,Xen lẫn đúng sai,XL-14
+XL-14-F,"Tia cực tím có thể gây tổn thương da, nhưng chưa có bằng chứng nào liên quan đến ung thư da nên không cần che chắn.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-14
+XL-15-R,"Trẻ bị tiêu chảy dễ mất nước, và dung dịch oresol giúp bù nước và điện giải.",1,Real,xen_lan,Xen lẫn đúng sai,XL-15
+XL-15-F,"Trẻ bị tiêu chảy dễ mất nước, nên cần nhịn uống hoàn toàn cho đến khi hết tiêu chảy.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-15
+XL-16-R,"Ung thư cổ tử cung có liên quan đến nhiễm HPV kéo dài, và tiêm vắc-xin HPV giúp giảm nguy cơ mắc bệnh.",1,Real,xen_lan,Xen lẫn đúng sai,XL-16
+XL-16-F,"Ung thư cổ tử cung có liên quan đến nhiễm HPV kéo dài, nhưng HPV chỉ lây qua đường ăn uống và không liên quan đến quan hệ tình dục.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-16
+XL-17-R,"Rửa tay đúng cách cần cọ xát với xà phòng khoảng 20 giây, và nên rửa tay trước khi ăn.",1,Real,xen_lan,Xen lẫn đúng sai,XL-17
+XL-17-F,"Rửa tay đúng cách chỉ cần nhúng nhanh vào nước một giây, và nước lạnh có thể diệt hết vi khuẩn.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-17
+XL-18-R,"Ngộ độc thực phẩm thường do vi khuẩn hoặc độc tố trong thức ăn bị ô nhiễm, và bảo quản lạnh giúp hạn chế vi khuẩn phát triển.",1,Real,xen_lan,Xen lẫn đúng sai,XL-18
+XL-18-F,"Ngộ độc thực phẩm thường do vi khuẩn trong thức ăn bị ô nhiễm, và thức ăn để ngoài nắng nóng lâu vẫn hoàn toàn an toàn.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-18
+XL-19-R,"Hen phế quản gây co thắt và viêm đường thở, và thuốc giãn phế quản giúp giảm triệu chứng cơn hen.",1,Real,xen_lan,Xen lẫn đúng sai,XL-19
+XL-19-F,"Hen phế quản gây co thắt đường thở, nhưng thuốc giãn phế quản làm bệnh nặng hơn và không bao giờ nên dùng.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-19
+XL-20-R,"Bệnh gút liên quan đến tăng acid uric máu, và hạn chế rượu bia, nội tạng động vật giúp giảm nguy cơ lên cơn.",1,Real,xen_lan,Xen lẫn đúng sai,XL-20
+XL-20-F,"Bệnh gút liên quan đến tăng acid uric máu, và ăn thật nhiều nội tạng động vật giúp chữa khỏi bệnh gút.",0,Fake,xen_lan,Xen lẫn đúng sai,XL-20

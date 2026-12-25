@@ -1,0 +1,48 @@
+{
+  "variant": "M5",
+  "split": "val",
+  "seed": 42,
+  "device": "cuda",
+  "checkpoint": "/content/drive/MyDrive/DACN/outputs/checkpoints/robust_v2_expanded_104/M5/best_model.pt",
+  "epoch": 1,
+  "training": "full_epochs",
+  "freeze_phobert": false,
+  "max_length": 192,
+  "truncated": 0,
+  "inference_batch_size": 32,
+  "fp16": true,
+  "peak_allocated_mib": 657.8525390625,
+  "peak_reserved_mib": 976.0,
+  "inference_seconds": 14.452856057999725,
+  "ms_per_sample": 1.6500577757734587,
+  "samples": 8759,
+  "accuracy": 0.9890398447311337,
+  "macro_f1": 0.9887670409240805,
+  "weighted_f1": 0.9890222573794701,
+  "macro_precision": 0.990443495781574,
+  "macro_recall": 0.9873052573419464,
+  "per_class": {
+    "Fake": {
+      "precision": 0.9989050095811661,
+      "recall": 0.9754076450147019,
+      "f1-score": 0.9870164998647553,
+      "support": 3741.0
+    },
+    "Real": {
+      "precision": 0.9819819819819819,
+      "recall": 0.9992028696691909,
+      "f1-score": 0.9905175819834058,
+      "support": 5018.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      3649,
+      92
+    ],
+    [
+      4,
+      5014
+    ]
+  ]
+}
